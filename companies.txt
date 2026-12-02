@@ -1,0 +1,667 @@
+# Company | ats slug (guess ok) | ats (optional: greenhouse, lever, ashby, smartrecruiters, workday)
+# The harvester tries Greenhouse, Ashby, Lever and SmartRecruiters for each slug and caches the one that answers.
+# Workday entries use slug format tenant|wdN|site.
+
+# --- seeded from past queue / applied URLs
+8Fleet Inc | 8fleet-inc | ashby
+Hippocratic Ai | Hippocratic%20AI | ashby
+Unlearn | Unlearn | ashby
+Valon | Valon | ashby
+Airgarage | airgarage | ashby
+Ambiencehealthcare | ambiencehealthcare | ashby
+Ambient.Ai | ambient.ai | ashby
+Apex Technology Inc | apex-technology-inc | ashby
+Claylabs | claylabs | ashby
+Composio | composio | ashby
+Conveo | conveo | ashby
+Daydream | daydream | ashby
+Eliseai | eliseai | ashby
+Flai | flai | ashby
+Freshpaint | freshpaint | ashby
+Harvey | harvey | ashby
+Hinge Health | hinge-health | ashby
+Incident | incident | ashby
+Method.Security | method.security | ashby
+Mistral.Ai | mistral.ai | ashby
+Modal | modal | ashby
+Parallel | parallel | ashby
+Picogrid | picogrid | ashby
+Plaid | plaid | ashby
+Protege | protege | ashby
+Ramp | ramp | ashby
+Rula | rula | ashby
+Sentry | sentry | ashby
+Sevaro | sevaro | ashby
+Simple Ai | simple-ai | ashby
+Socure | socure | ashby
+Temporal | temporal | ashby
+Valeriehealth | valeriehealth | ashby
+Amaehealth | amaehealth | greenhouse
+Andurilindustries | andurilindustries | greenhouse
+Anthropic | anthropic | greenhouse
+Atoms | atoms | greenhouse
+Chaosindustries | chaosindustries | greenhouse
+Claudecorps | claudecorps | greenhouse
+Fivetran | fivetran | greenhouse
+Gitlab | gitlab | greenhouse
+Huntress | huntress | greenhouse
+Mochihealth | mochihealth | greenhouse
+Raptortechnologies | raptortechnologies | greenhouse
+Redcellpartners | redcellpartners | greenhouse
+Springhealth66 | springhealth66 | greenhouse
+Vardaspace | vardaspace | greenhouse
+Verkada | verkada | greenhouse
+Flawlessai | flawlessai | lever
+Levelai | levelai | lever
+# --- SF Bay Area / Sacramento startups & scaleups
+Airtable | airtable
+OpenAI | openai
+Scale AI | scaleai
+Databricks | databricks
+Stripe | stripe
+Figma | figma
+Notion | notion
+Rippling | rippling
+Deel | deel
+Gusto | gusto
+Brex | brex
+Mercury | mercury
+Chime | chime
+Affirm | affirm
+Robinhood | robinhood
+Coinbase | coinbase
+Kraken | kraken.com
+Ripple | ripple
+Carta | carta
+Navan | navan
+Vanta | vanta
+Drata | drata
+Retool | retool
+Vercel | vercel
+Supabase | supabase
+Replit | replit
+Cursor (Anysphere) | anysphere
+Perplexity | perplexity
+Character.AI | character
+Glean | glean
+Sierra | sierra
+Decagon | decagon
+Hebbia | hebbia
+Cohere | cohere
+Writer | writer
+Jasper | jasper
+Runway | runwayml
+ElevenLabs | elevenlabs
+Pinecone | pinecone
+Weights & Biases | wandb
+Hugging Face | huggingface
+Samsara | samsara
+Flock Safety | flocksafety
+Ironclad | ironclad
+Gong | gong
+Outreach | outreach
+Salesloft | salesloft
+Clari | clari
+Apollo.io | apolloio
+Attentive | attentive
+Klaviyo | klaviyo
+Iterable | iterable
+Braze | braze
+Amplitude | amplitude
+Mixpanel | mixpanel
+Heap | heap
+Segment | segment
+Twilio | twilio
+Zendesk | zendesk
+Intercom | intercom
+Front | frontapp
+Asana | asana
+Atlassian | atlassian
+Dropbox | dropbox
+Box | boxinc
+DocuSign | docusign
+Okta | okta
+Cloudflare | cloudflare
+Fastly | fastly
+Snowflake | snowflake
+Confluent | confluent
+MongoDB | mongodb
+Elastic | elastic
+HashiCorp | hashicorp
+PagerDuty | pagerduty
+Datadog | datadog
+New Relic | newrelic
+Grafana Labs | grafanalabs
+Postman | postman
+GitHub | github
+Lattice | lattice
+Culture Amp | cultureamp
+Greenhouse | greenhouse
+Ashby | ashby
+Checkr | checkr
+Gem | gem
+Instacart | instacart
+DoorDash | doordashusa
+Lyft | lyft
+Airbnb | airbnb
+Pinterest | pinterest
+Reddit | reddit
+Discord | discord
+Nextdoor | nextdoor
+Yelp | yelp
+Eventbrite | eventbrite
+Faire | faire
+Flexport | flexport
+Convoy | convoy
+Motive | gomotive
+Toast | toast
+Square / Block | block
+Marqeta | marqeta
+Bill.com | billcom
+Expensify | expensify
+Tipalti | tipalti
+Pilot | pilot
+Puzzle | puzzle
+Rillet | rillet
+Numeric | numeric
+Mosaic | mosaic
+Pigment | pigment
+Ro | ro
+Hims & Hers | himshers
+Headway | headway
+Lyra Health | lyrahealth
+Modern Health | modernhealth
+Grow Therapy | growtherapy
+Alma | alma
+Cerebral | cerebral
+Color Health | color
+Freenome | freenome
+Grail | grail
+Benchling | benchling
+Komodo Health | komodohealth
+Abridge | abridge
+Hippocratic AI | Hippocratic AI
+Nabla | nabla
+Commure | commure
+Athelas | athelas
+Cedar | cedar
+Zocdoc | zocdoc
+Oscar Health | oscar
+Clover Health | cloverhealth
+Devoted Health | devoted
+Wheel | wheel
+Included Health | includedhealth
+Omada Health | omadahealth
+Virta Health | virtahealth
+Carbon Health | carbonhealth
+One Medical | onemedical
+Forward | forward
+Nuro | nuro
+Waymo | waymo
+Zoox | zoox
+Aurora | aurora
+Cruise | cruise
+Joby Aviation | jobyaviation
+Archer Aviation | archer
+Wisk | wisk
+Zipline | flyzipline
+Skydio | skydio
+Applied Intuition | appliedintuition
+Shield AI | shieldai
+Saronic | saronic
+Hadrian | hadrian
+Astranis | astranis
+Rocket Lab | rocketlab
+Relativity Space | relativity
+Planet Labs | planetlabs
+Watershed | watershed
+Arcadia | arcadia
+Span | span
+Redwood Materials | redwoodmaterials
+Form Energy | formenergy
+Sunrun | sunrun
+Palmetto | palmetto
+Opendoor | opendoor
+Compass | compass
+Pacaso | pacaso
+Divvy Homes | divvyhomes
+Landis | landis
+Bilt Rewards | bilt
+EvenUp | evenup
+Clio | clio
+Filevine | filevine
+Spellbook | spellbook
+Justworks | justworks
+Remote.com | remote
+Oyster | oyster
+Papaya Global | papayaglobal
+Workrise | workrise
+Instawork | instawork
+Wonolo | wonolo
+Handshake | joinhandshake
+Coursera | coursera
+Udemy | udemy
+Quizlet | quizlet
+Duolingo | duolingo
+Course Hero | coursehero
+Chegg | chegg
+Outschool | outschool
+Guild | guild
+MasterClass | masterclass
+Calm | calm
+Headspace | headspace
+Strava | strava
+Peloton | peloton
+Whoop | whoop
+Oura | oura
+Eight Sleep | eightsleep
+Allbirds | allbirds
+Rothy's | rothys
+Glossier | glossier
+Warby Parker | warbyparker
+Away | away
+Quince | quince
+Thrive Market | thrivemarket
+Gopuff | gopuff
+Grammarly | grammarly
+Loom | loom
+Miro | miro
+Canva | canva
+Webflow | webflow
+Zapier | zapier
+Calendly | calendly
+ClickUp | clickup
+Monday.com | mondaycom
+Smartsheet | smartsheet
+Coda | coda
+Superhuman | superhuman
+Linear | linear
+Common Room | commonroom
+Unify | unify
+Default | default
+Nooks | nooks
+Regie.ai | regieai
+11x | 11x
+Rox | rox
+Pylon | pylon
+Assembled | assembled
+Ada | ada
+Forethought | forethought
+Crescendo | crescendo
+Observe.AI | observeai
+Cresta | cresta
+Dialpad | dialpad
+Aircall | aircall
+Gorgias | gorgias
+Yotpo | yotpo
+Shopify | shopify
+Whatnot | whatnot
+StockX | stockx
+Poshmark | poshmark
+ThredUp | thredup
+The RealReal | therealreal
+Vivid Seats | vividseats
+Seatgeek | seatgeek
+Fever | fever
+Partiful | partiful
+Posh | posh
+Luma | luma
+Sword Health | swordhealth
+Spot AI | spotai
+Rhombus | rhombus
+Abnormal Security | abnormalsecurity
+Wiz | wiz
+Snyk | snyk
+Chainguard | chainguard
+Island | island
+Netskope | netskope
+Arctic Wolf | arcticwolf
+Tanium | tanium
+Persona | persona
+Alloy | alloy
+Sardine | sardine
+Unit21 | unit21
+Middesk | middesk
+Modern Treasury | moderntreasury
+Increase | increase
+Column | column
+Lithic | lithic
+Highnote | highnote
+Rain | rain
+Bolt | bolt
+Fora Travel | fora
+Hopper | hopper
+Mercor | mercor
+Micro1 | micro1
+Paraform | paraform
+Turing | turing
+Braintrust | braintrust
+Serval | serval
+WorkOS | workos
+Vapi | vapi
+Retell AI | retellai
+Bland AI | bland
+Deepgram | deepgram
+AssemblyAI | assemblyai
+Speak | speak
+Abacus.AI | abacusai
+Moveworks | moveworks
+Aisera | aisera
+Typeface | typeface
+Tome | tome
+Gamma | gamma
+Descript | descript
+Captions | captions
+Synthesia | synthesia
+HeyGen | heygen
+Pika | pika
+Luma AI | lumalabs
+Suno | suno
+Together AI | togetherai
+Fireworks AI | fireworksai
+Baseten | baseten
+Lambda | lambda
+Crusoe | crusoe
+CoreWeave | coreweave
+Cerebras | cerebras
+SambaNova | sambanovasystems
+Groq | groq
+Etched | etched
+# --- LA / OC / San Diego / Santa Barbara
+Snap | snap
+Riot Games | riotgames
+Blizzard Entertainment | blizzard
+Activision | activision | 
+Electronic Arts | ea
+Scopely | scopely
+Jam City | jamcity
+Pixelberry | pixelberry
+Hulu | hulu
+Tinder | tinder
+Hinge | hinge
+Grindr | grindr
+Bumble | bumble
+GoodRx | goodrx
+Hims & Hers | hims
+ServiceTitan | servicetitan
+SpaceX | spacex
+Relativity Space | relativityspace
+Firefly | fireflyspace
+Impulse Space | impulsespace
+Vast | vast
+Northwood Space | northwoodspace
+Epirus | epirus
+Castelion | castelion
+Ursa Major | ursamajor
+Divergent | divergent
+Rivian | rivian
+Canoo | canoo
+Fisker | fisker
+Tala | tala
+Dave | dave
+Aspiration | aspiration
+SoFi | sofi
+Truebill | truebill
+Scratch Financial | scratchfinancial
+Cherry | cherry
+Kikoff | kikoff
+Grow Credit | growcredit
+FloQast | floqast
+Payability | payability
+Boulevard | boulevard
+Honey | honey
+Dollar Shave Club | dollarshaveclub
+Tatcha | tatcha
+Golden Goose | goldengoose
+Faherty | faherty
+Skims | skims
+Good American | goodamerican
+FIGS | figs
+Parachute Home | parachutehome
+Revolve | revolve
+Fashion Nova | fashionnova
+Honest Company | honestcompany
+Liquid Death | liquiddeath
+Chubbies | chubbies
+Rhone | rhone
+Tatari | tatari
+Teads | teads
+Spokeo | spokeo
+ZipRecruiter | ziprecruiter
+LegalZoom | legalzoom
+Leaf Group | leafgroup
+Edmunds | edmunds
+TrueCar | truecar
+Cars.com | carscom
+CarGurus | cargurus
+Carvana | carvana
+Turo | turo
+Bird | bird
+Lime | lime
+Veo | veo
+Wonderwall | wonderwall
+Whisper | whisper
+Fandom | fandom
+FabFitFun | fabfitfun
+Ipsy | ipsy
+BeautyCounter | beautycounter
+Laylo | laylo
+Complex | complex
+Xsolla | xsolla
+Super League | superleague
+Skydance | skydance
+A24 | a24
+Fubo | fubotv
+Pluto TV | plutotv
+Tubi | tubi
+Crunchyroll | crunchyroll
+Univision | univision
+Live Nation | LiveNationEntertainment | smartrecruiters
+Ticketmaster | ticketmaster
+AEG | aeg
+Wasserman | wasserman
+CAA | caa
+UTA | uta
+WME | wme
+Endeavor | endeavor
+Klook | klook
+Gametime | gametime
+Dodgers | dodgers
+LAFC | lafc
+Rams | rams
+Chargers | chargers
+Angel City FC | angelcityfc
+Ring | ring
+Honk | honk
+Cloudbeds | cloudbeds
+Mammoth Biosciences | mammothbiosciences
+Dexcom | dexcom
+Illumina | illumina
+Masimo | masimo
+Glaukos | glaukos
+Viasat | viasat
+Qualcomm | qualcomm
+Teradata | teradata
+Intuit | intuit
+ResMed | resmed
+Kyriba | kyriba
+Tealium | tealium
+Classy | classy
+GoFundMe | gofundme
+Brain Corp | braincorp
+Anduril | anduril
+Petco | petco
+Jack in the Box | jackinthebox
+Sapphire | sapphire
+Seismic | seismic
+Procore | procore
+AppFolio | appfolio
+Invoca | invoca
+Yardi | yardi
+LogicMonitor | logicmonitor
+Apeel | apeel
+Sonos | sonos
+Impact.com | impact
+Mindbody | mindbody
+Ring Central | ringcentral
+Blackline | blackline
+Alteryx | alteryx
+Pacific Life | pacificlife
+Kareo | kareo
+Tebra | tebra
+Spectrum Health | spectrum
+Paciolan | paciolan
+Shift4 | shift4
+CrowdStrike | crowdstrike
+Cylance | cylance
+Kajabi | kajabi
+SmartRent | smartrent
+Rover | rover
+Wag | wag
+Bark | bark
+Faraday Future | faradayfuture
+Sweetgreen | sweetgreen
+Cava | cava
+Erewhon | erewhon
+Postmates | postmates
+Uber | uber
+# --- NYC / remote-friendly
+Squarespace | squarespace
+Etsy | etsy
+Yext | yext
+Noom | noom
+Talkspace | talkspace
+Cityblock | cityblock
+Two Chairs | twochairs
+Sesame | sesame
+Capsule | capsule
+Flatiron Health | flatironhealth
+Paige | paige
+Pager Health | pager
+Vestwell | vestwell
+Betterment | betterment
+Wealthfront | wealthfront
+Stash | stash
+Acorns | acorns
+Current | current
+Petal | petal
+Unit | unit
+Bond | bond
+Chainalysis | chainalysis
+Paxos | paxos
+Gemini | gemini
+Circle | circle
+Dataminr | dataminr
+Sprinklr | sprinklr
+DigitalOcean | digitalocean
+Cockroach Labs | cockroachlabs
+Hex | hex
+dbt Labs | dbtlabs
+Airbyte | airbyte
+Sigma Computing | sigmacomputing
+ThoughtSpot | thoughtspot
+Monte Carlo | montecarlodata
+Census | census
+Hightouch | hightouch
+Pendo | pendo
+Gainsight | gainsight
+Totango | totango
+Vitally | vitally
+Catalyst | catalyst
+ChurnZero | churnzero
+Planhat | planhat
+Spekit | spekit
+Highspot | highspot
+Mindtickle | mindtickle
+Seamless.AI | seamlessai
+ZoomInfo | zoominfo
+Lusha | lusha
+Cognism | cognism
+6sense | 6sense
+Demandbase | demandbase
+Bombora | bombora
+G2 | g2
+TrustRadius | trustradius
+Capterra | capterra
+Sprout Social | sproutsocial
+Hootsuite | hootsuite
+Later | later
+Linktree | linktree
+Teachable | teachable
+Thinkific | thinkific
+Podia | podia
+Patreon | patreon
+Substack | substack
+Beehiiv | beehiiv
+ConvertKit | convertkit
+Mailchimp | mailchimp
+Wistia | wistia
+Vimeo | vimeo
+Frame.io | frameio
+Lightricks | lightricks
+Splice | splice
+Cameo | cameo
+Kickstarter | kickstarter
+Indiegogo | indiegogo
+Uniswap | uniswaplabs
+OpenSea | opensea
+Dapper Labs | dapperlabs
+Alchemy | alchemy
+Fireblocks | fireblocks
+Anchorage Digital | anchorage
+Bitgo | bitgo
+Zip | zip
+Spendesk | spendesk
+TravelPerk | travelperk
+15Five | 15five
+Leapsome | leapsome
+BambooHR | bamboohr
+Paylocity | paylocity
+Paycor | paycor
+Namely | namely
+Zenefits | zenefits
+Sequoia One | sequoiaone
+Vouch | vouch
+Pie Insurance | pieinsurance
+Next Insurance | nextinsurance
+Coalition | coalition
+At-Bay | atbay
+Corvus | corvus
+Kin Insurance | kin
+Hippo | hippo
+Lemonade | lemonade
+Root | root
+Openly | openly
+Vetcove | vetcove
+Whop | whop
+Duet | duet
+JOOR | joor
+Trayd | trayd
+Vizcom | vizcom
+Vendelux | vendelux
+Maintouch | maintouch
+Verdun | verdun
+# --- Workday (big companies)
+Salesforce | salesforce:wd12:External_Career_Site | workday
+Adobe | adobe:wd5:external_experienced | workday
+Disney | disney:wd5:disneycareer | workday
+Workday | workday:wd5:Workday | workday
+NVIDIA | nvidia:wd5:NVIDIAExternalCareerSite | workday
+PayPal | paypal:wd1:jobs | workday
+Warner Bros. Discovery | warnerbros:wd5:global | workday
+Activision Blizzard | activision:wd1:External | workday
+T-Mobile | tmobile:wd1:External | workday
+Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
+Boeing | boeing:wd1:EXTERNAL_CAREERS | workday
+Illumina | illumina:wd1:illumina-careers | workday
+Dexcom | dexcom:wd1:Dexcom | workday
+Edwards Lifesciences | edwards:wd5:EdwardsCareers | workday
+Qualcomm | qualcomm:wd5:External | workday
+Intuit | intuit:wd1:Intuit | workday
+Mattel | mattel:wd5:Mattel | workday
+Sony Pictures | sonypictures:wd1:External | workday
+Wells Fargo | wf:wd1:WellsFargoJobs | workday
+Kaiser Permanente | kp:wd1:kp_careers | workday
+Cedars-Sinai | cedars:wd1:External | workday
+Visa | Visa | smartrecruiters
+ServiceNow | ServiceNow | smartrecruiters
