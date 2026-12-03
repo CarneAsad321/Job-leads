@@ -91,15 +91,15 @@ SF_CITIES = r"""san\ francisco|\bsf\b|bay\ area|oakland|berkeley|emeryville|alam
     milpitas|fremont|newark,\ ca|union\ city|hayward|san\ leandro|pleasanton|dublin,\ ca|livermore|san\ ramon|
     walnut\ creek|concord,\ ca|danville|lafayette,\ ca|orinda|martinez|vallejo|benicia|
     los\ gatos|campbell|saratoga|morgan\ hill|gilroy|santa\ cruz|scotts\ valley|watsonville|
-    monterey|carmel|salinas|marina,\ ca|seaside|
+    monterey|carmel(-by-the-sea|,\ ca)|salinas|marina,\ ca|seaside|
     san\ rafael|novato|mill\ valley|sausalito|larkspur|corte\ madera|petaluma|santa\ rosa|sonoma|napa|
     healdsburg|rohnert\ park|fairfield,\ ca|vacaville|
     sacramento|west\ sacramento|davis|woodland,\ ca|roseville|rocklin|folsom|el\ dorado\ hills|
     rancho\ cordova|elk\ grove|citrus\ heights|auburn,\ ca|granite\ bay|lincoln,\ ca|placerville|
     peninsula|silicon\ valley|south\ bay"""
-LA_CITIES = r"""los\ angeles|\bla\b|l\.a\.|santa\ monica|venice|marina\ del\ rey|playa\ vista|playa\ del\ rey|culver\ city|
-    el\ segundo|hawthorne|manhattan\ beach|hermosa\ beach|redondo\ beach|torrance|gardena|carson|long\ beach|
-    lakewood,\ ca|cerritos|downey|norwalk|whittier|la\ mirada|commerce,\ ca|vernon|el\ monte|
+LA_CITIES = r"""los\ angeles|l\.a\.|santa\ monica|venice|marina\ del\ rey|playa\ vista|playa\ del\ rey|culver\ city|
+    el\ segundo|hawthorne|manhattan\ beach|hermosa\ beach|redondo\ beach|torrance|gardena|carson(?!\ city)|long\ beach|
+    lakewood,\ ca|cerritos|downey|norwalk|whittier|la\ mirada|commerce,\ ca|vernon,\ ca|el\ monte|
     pasadena|glendale|burbank|north\ hollywood|studio\ city|sherman\ oaks|encino|van\ nuys|universal\ city|
     hollywood|west\ hollywood|beverly\ hills|century\ city|westwood|brentwood|malibu|calabasas|
     woodland\ hills|chatsworth|northridge|san\ fernando|valencia|santa\ clarita|lancaster,\ ca|palmdale|
@@ -126,7 +126,7 @@ RE_NON_US = re.compile(r"""canada|toronto|vancouver|montreal|ontario(?!,\ ca)|\b
     germany|berlin|munich|france|paris|spain|madrid|barcelona|portugal|lisbon|netherlands|amsterdam|poland|warsaw|
     india|bangalore|bengaluru|hyderabad|pune|mumbai|delhi|gurgaon|noida|chennai|singapore|australia|sydney|melbourne|
     japan|tokyo|korea|seoul|china|shanghai|beijing|hong\ kong|taiwan|philippines|manila|brazil|mexico|argentina|
-    colombia|chile|\bcan\b|\baus\b|\bcri\b|queensland|brisbane|perth|israel|tel\ aviv|pakistan|islamabad|lahore|karachi|ukraine|kyiv|romania|bucharest|serbia|belgrade|vietnam|egypt|cairo|turkey|istanbul|greece|athens|czech|prague|hungary|budapest|sweden|stockholm|norway|denmark|copenhagen|finland|switzerland|zurich|austria|vienna|italy|milan|rome|belgium|brussels|estonia|lithuania|latvia|indonesia|jakarta|malaysia|thailand|bangkok|new\ zealand|auckland|costa\ rica|uruguay|peru|guatemala|emea|apac|latam|europe|\beu\b|uae|dubai|south\ africa|nigeria|kenya""", re.I | re.X)
+    colombia|chile|\bcan\b|m[eé]x|heredia|nantes|\bfr\b\s*$|\bcr\b\s*$|\bmx\b\s*$|\baus\b|\bcri\b|queensland|brisbane|perth|israel|tel\ aviv|pakistan|islamabad|lahore|karachi|ukraine|kyiv|romania|bucharest|serbia|belgrade|vietnam|egypt|cairo|turkey|istanbul|greece|athens|czech|prague|hungary|budapest|sweden|stockholm|norway|denmark|copenhagen|finland|switzerland|zurich|austria|vienna|italy|milan|rome|belgium|brussels|estonia|lithuania|latvia|indonesia|jakarta|malaysia|thailand|bangkok|new\ zealand|auckland|costa\ rica|uruguay|peru|guatemala|emea|apac|latam|europe|\beu\b|uae|dubai|south\ africa|nigeria|kenya""", re.I | re.X)
 RE_OTHER_STATE = re.compile(r"""(?:,|(?i:\bremote)\s*-)\s*(AL|AK|AZ|AR|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b|
     (?i:\b(texas|washington|colorado|illinois|georgia|florida|massachusetts|arizona|oregon|utah|tennessee|virginia|ohio|michigan|minnesota|
     north\ carolina|pennsylvania|new\ jersey|seattle|austin|dallas|houston|denver|chicago|atlanta|boston|miami|phoenix|portland|
@@ -134,17 +134,30 @@ RE_OTHER_STATE = re.compile(r"""(?:,|(?i:\bremote)\s*-)\s*(AL|AK|AZ|AR|CO|CT|DE|
 RE_STATE_ONLY = re.compile(r",\s*(ca|california)\b", re.I)
 
 
+def _segment_bucket(seg):
+    if not seg.strip():
+        return None
+    if RE_NON_US.search(seg) or RE_OTHER_STATE.search(seg):
+        return None
+    if CENTRAL_VALLEY.search(seg):
+        return None
+    if RE_LA.search(seg):
+        return "LA"
+    if RE_SF.search(seg):
+        return "SF Bay Area"
+    if RE_NYC.search(seg):
+        return "NYC"
+    return None
+
+
 def bucket_for(location, remote_flag=False):
     loc = location or ""
-    if CENTRAL_VALLEY.search(loc) and not (RE_SF.search(loc) or RE_LA.search(loc)):
-        return None
-    if RE_LA.search(loc):
-        return "LA"
-    if RE_SF.search(loc):
-        return "SF Bay Area"
-    if RE_NYC.search(loc) and not RE_NON_US.search(loc):
-        return "NYC"
-    if RE_NON_US.search(loc):
+    segs = [x for x in re.split(r"\s*(?:;|\|)\s*", loc) if x.strip()]
+    found = [b for b in (_segment_bucket(x) for x in segs) if b]
+    for pref in ("LA", "SF Bay Area", "NYC"):
+        if pref in found:
+            return pref
+    if RE_NON_US.search(loc) and not re.search(r"united states|\busa?\b|remote.{0,6}us", loc, re.I):
         return None
     other_state = RE_OTHER_STATE.search(loc)
     if RE_REMOTE.search(loc) and not other_state:
@@ -154,8 +167,17 @@ def bucket_for(location, remote_flag=False):
     return None
 
 
+HARD_EXCLUDE = re.compile(r"""general\ manager|asbestos|\btem\b|materials\ analyst|housekeeping|dispatcher|animal|data\ entry|annotation|
+    behavioral|teacher|tutor|producer|regulatory|da\ vinci|document\ control|operator|equipment\ associate|social\ worker|home\ care|
+    docketing|application\ analyst|epic\ systems|facilities|maintenance|inventory|working\ student|executive\ assistant|chemist|
+    p&id|\bleader\b|specialist\ [2-5]\b|construction|aviation|sustainability|finops|billing|payment\ integrity|authorization|
+    servicing|mobility\ specialist|orientation|enrollment|patient|caregiver|warehouse|courier|\bdriver\b|at&t""", re.I | re.X)
+
+
 def title_ok(title):
     t = title or ""
+    if HARD_EXCLUDE.search(t):
+        return False
     if not INCLUDE.search(t):
         return False
     if RE_NON_US.search(t):
@@ -315,6 +337,8 @@ def smartrecruiters(slug, company):
             return None
         for j in content:
             l = j.get("location") or {}
+            if (l.get("country") or "us").lower() not in ("us", "usa", "united states"):
+                continue
             loc = ", ".join(x for x in [l.get("city"), l.get("region"), l.get("country")] if x)
             out.append(dict(company=company, ats="SmartRecruiters", slug=slug, title=j.get("name", ""),
                             location=loc, url=f"https://jobs.smartrecruiters.com/{slug}/{j.get('id')}",
@@ -336,6 +360,22 @@ def workday_posted(txt):
     return None
 
 
+import threading
+WD_SEM = threading.Semaphore(4)
+
+
+def wd_post(url, body):
+    for attempt in range(4):
+        with WD_SEM:
+            st, js = get(url, data=body, retries=1)
+        if st == 200 and js:
+            return st, js
+        if st in (404, 400, 410):
+            return st, None
+        time.sleep(2 + 3 * attempt)
+    return st, None
+
+
 def workday(spec, company):
     # spec: "tenant:wdN:site"
     tenant, wd, site = spec.split(":")
@@ -345,7 +385,7 @@ def workday(spec, company):
     queries = ["coordinator", "associate", "representative", "specialist", "analyst"]
     seen = set()
     for q in queries:
-        st, js = get(api, data={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
+        st, js = wd_post(api, {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
         if st != 200 or not js:
             if not out and q == queries[0]:
                 return None
