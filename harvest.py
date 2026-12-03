@@ -444,6 +444,62 @@ def load_companies():
     return rows
 
 
+DISCOVERY_SOURCES = [
+    "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
+    "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/.github/scripts/listings.json",
+]
+SLUG_PATTERNS = [
+    ("greenhouse", r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([A-Za-z0-9_-]+)"),
+    ("lever", r"jobs\.lever\.co/([A-Za-z0-9_.-]+)"),
+    ("ashby", r"jobs\.ashbyhq\.com/([A-Za-z0-9_.%-]+)"),
+    ("smartrecruiters", r"jobs\.smartrecruiters\.com/([A-Za-z0-9_-]+)"),
+    ("workday", r"https?://([a-z0-9-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)"),
+]
+RE_TARGET_LOC = re.compile(r", CA\b|California|San Francisco|Los Angeles|San Diego|San Jose|Palo Alto|Mountain View|"
+                           r"Sunnyvale|Irvine|Santa Monica|Sacramento|Oakland|Santa Barbara|New York|NYC|Remote", re.I)
+
+
+def discover_companies(known_slugs):
+    """Grow the company list automatically: read public job-tracker lists and keep every company
+    that has posted a California, NYC or remote job. Saved to data/auto_companies.txt."""
+    path = os.path.join(DATA, "auto_companies.txt")
+    rows = {}
+    if os.path.exists(path):
+        for line in open(path):
+            p = [x.strip() for x in line.split("|")]
+            if len(p) == 3:
+                rows[p[1].lower()] = tuple(p)
+    added = 0
+    for src in DISCOVERY_SOURCES:
+        try:
+            req = urllib.request.Request(src, headers={"User-Agent": UA["User-Agent"]})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                items = json.loads(r.read().decode("utf-8", "replace"))
+        except Exception:
+            continue
+        for j in items:
+            if not any(RE_TARGET_LOC.search(l or "") for l in (j.get("locations") or [])):
+                continue
+            u = j.get("url") or ""
+            for a, p in SLUG_PATTERNS:
+                m = re.search(p, u)
+                if not m:
+                    continue
+                slug = f"{m.group(1)}:{m.group(2)}:{m.group(3)}" if a == "workday" else m.group(1)
+                if slug.lower() in ("jobs", "embed") or slug.split(":")[-1].lower() in ("job", "details"):
+                    break
+                k = slug.lower()
+                if k not in known_slugs and k not in rows:
+                    name = re.sub(r"[|\n]", " ", j.get("company_name") or slug).strip()
+                    rows[k] = (name, slug, a)
+                    added += 1
+                break
+    with open(path, "w") as f:
+        for name, slug, a in sorted(rows.values(), key=lambda x: x[0].lower()):
+            f.write(f"{name} | {slug} | {a}\n")
+    return [(n, s, a) for n, s, a in rows.values()], added
+
+
 def resolve(name, slug, ats, cache):
     """Return list of postings for a company, trying ATSs until one answers. Caches the winner."""
     key = f"{name}|{slug}"
@@ -479,6 +535,9 @@ def main():
     cache_path = os.path.join(DATA, "ats_cache.json")
     cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
     companies = load_companies()
+    known = {s.lower() for _, s, _ in companies}
+    auto, auto_added = discover_companies(known)
+    companies += auto
     raw, failures, per_company = [], [], {}
     with cf.ThreadPoolExecutor(max_workers=24) as ex:
         futs = {ex.submit(resolve, n, s, a, cache): (n, s) for n, s, a in companies}
@@ -540,6 +599,7 @@ def main():
         w.writerows(leads)
     json.dump(cache, open(cache_path, "w"), indent=1, sort_keys=True)
     log = dict(run_at=NOW.isoformat(), lookback_days=LOOKBACK_DAYS, companies=len(companies),
+               auto_companies=len(auto), auto_added_today=auto_added,
                resolved=len(per_company), unresolved=sorted(failures), funnel=counts, leads=len(leads),
                by_bucket={b: sum(1 for l in leads if l["bucket"] == b) for b in ["LA", "SF Bay Area", "NYC", "Remote"]},
                by_track={t: sum(1 for l in leads if l["track"] == t) for t in ["Project/Ops", "Marketing", "Sales", "Recruiting"]})
