@@ -76,7 +76,7 @@ EXCLUDE = re.compile(r"""(
     insurance\ agent|financial\ advisor|wealth\ advisor|security\ officer|guard|
     designer|design\b|illustrator|animator|video\ editor|copywriter|writer|editor|
     data\ engineer|data\ analyst|financial\ analyst|fp&a|security\ analyst|soc\ analyst|credit\ analyst|quant|machine\ learning|\bml\b|\bai\ engineer|devops|\bsre\b|it\ support|help\ ?desk|
-    store\ (manager|associate)|retail\ (sales\ )?associate|cashier|stocker|crew\ member|
+    store\ (manager|associate)|enterprise|strategic\ account|hiring\ event|safety|\behs\b|hazmat|data\ center|network\ specialist|propulsion|structures|vulnerab|\bkyc\b|credit\ policy|general\ manager|front\ desk|support\ specialist|robotics\ data|\bgroup\b|technical\ program|security|\baml\b|compliance|licensing|investigat|risk|pricing|banking|\bseo\b|\baeo\b|test\ specialist|manufactur|additive|receivable|payable|supervisor|buyer|planner|procurement|purchasing|quality|clinical|medical|lab\b|laboratory|field\ service|installer|install|\bsite\ |logistics\ specialist|supply\ chain|tax|legal|privacy|trust\ &|fraud|underwriting|claims|retail\ (sales\ )?associate|cashier|stocker|crew\ member|
     call\ center|customer\ service\ representative|collections?\ (agent|specialist)|
     \bmanager\b(?<!account\ manager)(?<!product\ manager)(?<!program\ manager)(?<!project\ manager)(?<!success\ manager)
 )""", re.I | re.X)
@@ -108,7 +108,7 @@ LA_CITIES = r"""los\ angeles|\bla\b|l\.a\.|santa\ monica|venice|marina\ del\ rey
     orange\ county|irvine|newport\ beach|costa\ mesa|santa\ ana|anaheim|tustin|orange,\ ca|fullerton|
     huntington\ beach|lake\ forest|mission\ viejo|laguna|aliso\ viejo|san\ clemente|rancho\ santa\ margarita|
     foothill\ ranch|brea|buena\ park|cypress,\ ca|garden\ grove|fountain\ valley|seal\ beach|yorba\ linda|
-    inland\ empire|riverside|san\ bernardino|ontario,\ ca|rancho\ cucamonga|upland|chino|corona|fontana|
+    inland\ empire|riverside|san\ bernardino|ontario,\ ca\b|rancho\ cucamonga|upland|chino|corona|fontana|
     redlands|temecula|murrieta|moreno\ valley|palm\ springs|palm\ desert|indio|
     ventura|oxnard|camarillo|thousand\ oaks|westlake\ village|simi\ valley|moorpark|agoura\ hills|newbury\ park|
     santa\ barbara|goleta|carpinteria|montecito|santa\ maria|lompoc|san\ luis\ obispo|paso\ robles|
@@ -116,7 +116,7 @@ LA_CITIES = r"""los\ angeles|\bla\b|l\.a\.|santa\ monica|venice|marina\ del\ rey
     san\ diego|la\ jolla|carlsbad|oceanside|encinitas|del\ mar|solana\ beach|escondido|san\ marcos|vista,\ ca|
     chula\ vista|national\ city|poway|sorrento|rancho\ bernardo|el\ cajon|santee|la\ mesa|coronado|
     southern\ california|socal"""
-NYC_CITIES = r"new\ york|\bnyc\b|\bny\b|manhattan|brooklyn|queens|bronx|staten\ island|jersey\ city|hoboken"
+NYC_CITIES = r"new\ york\ city|new\ york,\ (ny|new\ york)|^\s*new\ york\s*(;|$)|\bnyc\b|ny\ office|manhattan|brooklyn|queens\b|bronx|staten\ island|jersey\ city|hoboken"
 CENTRAL_VALLEY = re.compile(r"fresno|visalia|bakersfield|modesto|stockton|merced|turlock|tracy|manteca|hanford|tulare|porterville|madera|lodi|delano|clovis|yuba|chico|redding", re.I)
 RE_SF = re.compile(SF_CITIES, re.I | re.X)
 RE_LA = re.compile(LA_CITIES, re.I | re.X)
@@ -126,7 +126,11 @@ RE_NON_US = re.compile(r"""canada|toronto|vancouver|montreal|ontario(?!,\ ca)|\b
     germany|berlin|munich|france|paris|spain|madrid|barcelona|portugal|lisbon|netherlands|amsterdam|poland|warsaw|
     india|bangalore|bengaluru|hyderabad|pune|mumbai|delhi|gurgaon|noida|chennai|singapore|australia|sydney|melbourne|
     japan|tokyo|korea|seoul|china|shanghai|beijing|hong\ kong|taiwan|philippines|manila|brazil|mexico|argentina|
-    colombia|chile|israel|tel\ aviv|emea|apac|latam|europe|\beu\b|uae|dubai|south\ africa|nigeria|kenya""", re.I | re.X)
+    colombia|chile|\bcan\b|\baus\b|\bcri\b|queensland|brisbane|perth|israel|tel\ aviv|pakistan|islamabad|lahore|karachi|ukraine|kyiv|romania|bucharest|serbia|belgrade|vietnam|egypt|cairo|turkey|istanbul|greece|athens|czech|prague|hungary|budapest|sweden|stockholm|norway|denmark|copenhagen|finland|switzerland|zurich|austria|vienna|italy|milan|rome|belgium|brussels|estonia|lithuania|latvia|indonesia|jakarta|malaysia|thailand|bangkok|new\ zealand|auckland|costa\ rica|uruguay|peru|guatemala|emea|apac|latam|europe|\beu\b|uae|dubai|south\ africa|nigeria|kenya""", re.I | re.X)
+RE_OTHER_STATE = re.compile(r"""(?:,|(?i:\bremote)\s*-)\s*(AL|AK|AZ|AR|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b|
+    (?i:\b(texas|washington|colorado|illinois|georgia|florida|massachusetts|arizona|oregon|utah|tennessee|virginia|ohio|michigan|minnesota|
+    north\ carolina|pennsylvania|new\ jersey|seattle|austin|dallas|houston|denver|chicago|atlanta|boston|miami|phoenix|portland|
+    nashville|salt\ lake|raleigh|philadelphia|pittsburgh|detroit|minneapolis|charlotte|st\.?\ louis|kansas\ city|columbus|tampa|orlando|tempe|scottsdale|indianapolis|cincinnati|cleveland|baltimore|richmond,\ va|las\ vegas|reno|boise|albuquerque|omaha|milwaukee|louisville|memphis|new\ orleans|oklahoma|tucson|el\ paso)\b)""", re.X)
 RE_STATE_ONLY = re.compile(r",\s*(ca|california)\b", re.I)
 
 
@@ -140,7 +144,12 @@ def bucket_for(location, remote_flag=False):
         return "SF Bay Area"
     if RE_NYC.search(loc) and not RE_NON_US.search(loc):
         return "NYC"
-    if (remote_flag or RE_REMOTE.search(loc)) and not RE_NON_US.search(loc):
+    if RE_NON_US.search(loc):
+        return None
+    other_state = RE_OTHER_STATE.search(loc)
+    if RE_REMOTE.search(loc) and not other_state:
+        return "Remote"
+    if remote_flag and not other_state and re.search(r"united states|\busa?\b|north america|^\s*;?\s*$", loc, re.I):
         return "Remote"
     return None
 
@@ -148,6 +157,8 @@ def bucket_for(location, remote_flag=False):
 def title_ok(title):
     t = title or ""
     if not INCLUDE.search(t):
+        return False
+    if RE_NON_US.search(t):
         return False
     if EXCLUDE.search(t):
         if re.search(r"\bmanager\b", t, re.I) and MANAGER_OK.search(t) and not re.search(
@@ -202,9 +213,11 @@ def top_pay_ok(sal):
         nums.append(v)
     if not nums:
         return True
-    top = max(nums)
+    top, bottom = max(nums), min(nums)
     if re.search(r"hour|hr", sal, re.I) or top < 300:
         return top >= 25
+    if bottom > 120000:
+        return False
     return top >= 60000
 
 
@@ -329,8 +342,7 @@ def workday(spec, company):
     base = f"https://{tenant}.{wd}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{tenant}/{site}/jobs"
     out = []
-    queries = ["coordinator", "associate", "sales development", "business development", "recruit",
-               "marketing", "operations", "analyst", "product", "account executive", "specialist"]
+    queries = ["coordinator", "associate", "representative", "specialist", "analyst"]
     seen = set()
     for q in queries:
         st, js = get(api, data={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
@@ -428,7 +440,7 @@ def main():
     cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
     companies = load_companies()
     raw, failures, per_company = [], [], {}
-    with cf.ThreadPoolExecutor(max_workers=16) as ex:
+    with cf.ThreadPoolExecutor(max_workers=24) as ex:
         futs = {ex.submit(resolve, n, s, a, cache): (n, s) for n, s, a in companies}
         for f in cf.as_completed(futs):
             n, s = futs[f]
@@ -492,6 +504,20 @@ def main():
                by_bucket={b: sum(1 for l in leads if l["bucket"] == b) for b in ["LA", "SF Bay Area", "NYC", "Remote"]},
                by_track={t: sum(1 for l in leads if l["track"] == t) for t in ["Project/Ops", "Marketing", "Sales", "Recruiting"]})
     json.dump(log, open(os.path.join(DATA, "run_log.json"), "w"), indent=1)
+    # Human-readable summary that GitHub shows nicely when you open data/LEADS.md
+    central = NOW - dt.timedelta(hours=6)
+    md = [f"# Job leads: {central.strftime('%a %b %d, %Y %I:%M %p')} Central", "",
+          f"Checked **{len(per_company)}** company job boards ({counts['raw']:,} open jobs). "
+          f"**{len(leads)}** match your titles, regions, pay and the last {LOOKBACK_DAYS} days.", "",
+          "| Region | Leads |", "|---|---|"] + [f"| {b} | {n} |" for b, n in log["by_bucket"].items()] + [
+          "", "| Track | Leads |", "|---|---|"] + [f"| {t} | {n} |" for t, n in log["by_track"].items()] + [
+          "", "These are raw leads. The 5:30 AM queue build removes duplicates and jobs you already applied to,",
+          "checks each one, and adds the best ones to Airtable.", "",
+          "| Posted | Company | Title | Region | Location | Pay | Link |", "|---|---|---|---|---|---|---|"]
+    for l in leads:
+        cell = lambda x: str(x or "").replace("|", "/").replace("\n", " ")[:60]
+        md.append(f"| {l['posted']} | {cell(l['company'])} | {cell(l['title'])} | {l['bucket']} | {cell(l['location'])} | {cell(l['salary'])} | [open]({l['url']}) |")
+    open(os.path.join(DATA, "LEADS.md"), "w").write("\n".join(md) + "\n")
     print(json.dumps({k: v for k, v in log.items() if k != "unresolved"}, indent=1))
     print(f"unresolved companies: {len(failures)}")
 
