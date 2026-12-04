@@ -1,13 +1,16 @@
 Adobe | adobe:wd5:external_experienced | workday
 Applied Intuition | appliedintuition | greenhouse
+CHIRP Robotics | chirprobotics | lever
 Dexcom | dexcom:wd1:Dexcom | workday
 Diamond Foundry | diamondfoundry | lever
 Edwards Lifesciences | edwards:wd5:edwardscareers | workday
+FedEx Freight | freight:wd108:FXF_External_Career_Site | workday
 Fireworks AI | fireworksai | greenhouse
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Intel | intel:wd1:en-us | workday
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
+Podium Automation | podium-automation | ashby
 Postman | postman | greenhouse
 Rady Children's Health | rch:wd108:Careers | workday
 Success Academy Charter School | successacademycharterschool | greenhouse
