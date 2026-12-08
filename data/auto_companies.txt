@@ -2,8 +2,10 @@ Abaka AI | abaka.ai | ashby
 Adobe | adobe:wd5:external_experienced | workday
 American Express Global Business Travel | travelhrportal:wd1:jobs | workday
 Applied Intuition | appliedintuition | greenhouse
+Baba | baba | ashby
 CHIRP Robotics | chirprobotics | lever
 Dexcom | dexcom:wd1:Dexcom | workday
+DHI Group | dhigroupinc | greenhouse
 Diamond Foundry | diamondfoundry | lever
 DLH | dlhcorporation | greenhouse
 Draper | draper:wd5:Draper_Careers | workday
@@ -14,6 +16,8 @@ Fireworks AI | fireworksai | greenhouse
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Intel | intel:wd1:en-us | workday
+Machina Cognita Technologies | machinacognita | ashby
+Maersk | maersk:wd3:Maersk_Manual | workday
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
 Podium Automation | podium-automation | ashby
 Postman | postman | greenhouse
@@ -24,7 +28,9 @@ Success Academy Charter School | successacademycharterschool | greenhouse
 T-Mobile | tmobile:wd1:External | workday
 The Boeing Company | boeing:wd1:EXTERNAL_CAREERS | workday
 Twin Labs | twin-so | ashby
+Underwriters Laboratories | ulse:wd5:ulricareers | workday
 University Corporation for Atmospheric Research | ucar:wd5:UCAR_Careers | workday
 Warner Bros. | warnerbros:wd5:global | workday
 WhatNot | whatnot | ashby
 Withum | withum:wd108:CR_Career_Site | workday
+Woven | woven-by-toyota | lever
