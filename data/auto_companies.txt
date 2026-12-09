@@ -1,4 +1,5 @@
 Abaka AI | abaka.ai | ashby
+Absci | absci | ashby
 Adobe | adobe:wd5:external_experienced | workday
 American Express Global Business Travel | travelhrportal:wd1:jobs | workday
 Applied Intuition | appliedintuition | greenhouse
@@ -16,11 +17,14 @@ Fireworks AI | fireworksai | greenhouse
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Intel | intel:wd1:en-us | workday
+Kroll Bond Rating Agency | krollbondratingagency | greenhouse
 Machina Cognita Technologies | machinacognita | ashby
 Maersk | maersk:wd3:Maersk_Manual | workday
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
+Pathward | pathward | greenhouse
 Podium Automation | podium-automation | ashby
 Postman | postman | greenhouse
+Quantum Space | quantumspacellc | greenhouse
 Rady Children's Health | rch:wd108:Careers | workday
 Rescale | rescale | ashby
 Spade | spade | ashby
@@ -30,6 +34,7 @@ The Boeing Company | boeing:wd1:EXTERNAL_CAREERS | workday
 Twin Labs | twin-so | ashby
 Underwriters Laboratories | ulse:wd5:ulricareers | workday
 University Corporation for Atmospheric Research | ucar:wd5:UCAR_Careers | workday
+USAA | usaa:wd1:USAAJOBSWD | workday
 Warner Bros. | warnerbros:wd5:global | workday
 WhatNot | whatnot | ashby
 Withum | withum:wd108:CR_Career_Site | workday
