@@ -4,6 +4,8 @@ Adobe | adobe:wd5:external_experienced | workday
 American Express Global Business Travel | travelhrportal:wd1:jobs | workday
 Applied Intuition | appliedintuition | greenhouse
 Baba | baba | ashby
+Bayesian Health | bayesianhealth | ashby
+BlackLine | blackline:wd108:BlackLineCareers | workday
 CHIRP Robotics | chirprobotics | lever
 Dexcom | dexcom:wd1:Dexcom | workday
 DHI Group | dhigroupinc | greenhouse
@@ -14,6 +16,7 @@ Edwards Lifesciences | edwards:wd5:edwardscareers | workday
 Evio | evio | greenhouse
 FedEx Freight | freight:wd108:FXF_External_Career_Site | workday
 Fireworks AI | fireworksai | greenhouse
+Forward Networks | forwardnetworks | greenhouse
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Intel | intel:wd1:en-us | workday
@@ -38,4 +41,5 @@ USAA | usaa:wd1:USAAJOBSWD | workday
 Warner Bros. | warnerbros:wd5:global | workday
 WhatNot | whatnot | ashby
 Withum | withum:wd108:CR_Career_Site | workday
+World Mechanics | worldmechanics | ashby
 Woven | woven-by-toyota | lever
