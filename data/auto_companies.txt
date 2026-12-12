@@ -20,6 +20,7 @@ FedEx Freight | freight:wd108:FXF_External_Career_Site | workday
 Fireworks AI | fireworksai | greenhouse
 Forward Networks | forwardnetworks | greenhouse
 Gauntlet Networks | gauntlet | lever
+Genius Sports | geniussports | greenhouse
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Intel | intel:wd1:en-us | workday
@@ -27,6 +28,7 @@ Kroll Bond Rating Agency | krollbondratingagency | greenhouse
 Liberty University | liberty:wd5:lu_job_board_staff | workday
 Machina Cognita Technologies | machinacognita | ashby
 Maersk | maersk:wd3:Maersk_Manual | workday
+Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
 Pathward | pathward | greenhouse
 Podium Automation | podium-automation | ashby
@@ -39,6 +41,7 @@ Spade | spade | ashby
 Success Academy Charter School | successacademycharterschool | greenhouse
 T-Mobile | tmobile:wd1:External | workday
 The Boeing Company | boeing:wd1:EXTERNAL_CAREERS | workday
+The Clearing House | theclearinghouse:wd108:TheClearingHouse | workday
 Twin Labs | twin-so | ashby
 Underwriters Laboratories | ulse:wd5:ulricareers | workday
 University Corporation for Atmospheric Research | ucar:wd5:UCAR_Careers | workday
