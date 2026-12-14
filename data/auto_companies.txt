@@ -52,3 +52,4 @@ Winklevoss Capital | winklevosscapital | ashby
 Withum | withum:wd108:CR_Career_Site | workday
 World Mechanics | worldmechanics | ashby
 Woven | woven-by-toyota | lever
+zaimler | zaimler | lever
