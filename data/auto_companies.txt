@@ -1,6 +1,7 @@
 Abaka AI | abaka.ai | ashby
 Absci | absci | ashby
 Adobe | adobe:wd5:external_experienced | workday
+Aevius Labs | aevius | ashby
 American Express Global Business Travel | travelhrportal:wd1:jobs | workday
 Applied Intuition | appliedintuition | greenhouse
 AstraZeneca | astrazeneca:wd3:Careers | workday
@@ -9,6 +10,7 @@ Bayesian Health | bayesianhealth | ashby
 BlackLine | blackline:wd108:BlackLineCareers | workday
 CHIRP Robotics | chirprobotics | lever
 Cigna Group | cigna:wd5:cignacareers | workday
+Clark Construction | clark:wd503:clarkexternal | workday
 Dexcom | dexcom:wd1:Dexcom | workday
 DHI Group | dhigroupinc | greenhouse
 Diamond Foundry | diamondfoundry | lever
@@ -21,9 +23,12 @@ Fireworks AI | fireworksai | greenhouse
 Forward Networks | forwardnetworks | greenhouse
 Gauntlet Networks | gauntlet | lever
 Genius Sports | geniussports | greenhouse
+Hewlett Packard Enterprise | hpe:wd5:WFMathpe | workday
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Intel | intel:wd1:en-us | workday
+January | january | ashby
+Kafene | kafene | ashby
 Kroll Bond Rating Agency | krollbondratingagency | greenhouse
 Liberty University | liberty:wd5:lu_job_board_staff | workday
 Machina Cognita Technologies | machinacognita | ashby
@@ -37,11 +42,13 @@ Quantum Space | quantumspacellc | greenhouse
 Rady Children's Health | rch:wd108:Careers | workday
 Redly Games | redlygames | ashby
 Rescale | rescale | ashby
+Snap | snapchat:wd1:sourced | workday
 Spade | spade | ashby
 Success Academy Charter School | successacademycharterschool | greenhouse
 T-Mobile | tmobile:wd1:External | workday
 The Boeing Company | boeing:wd1:EXTERNAL_CAREERS | workday
 The Clearing House | theclearinghouse:wd108:TheClearingHouse | workday
+TP-ICAP | tp:wd107:TP-ICAP | workday
 Twin Labs | twin-so | ashby
 Underwriters Laboratories | ulse:wd5:ulricareers | workday
 University Corporation for Atmospheric Research | ucar:wd5:UCAR_Careers | workday
