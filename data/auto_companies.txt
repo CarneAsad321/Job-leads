@@ -3,14 +3,17 @@ Absci | absci | ashby
 Adobe | adobe:wd5:external_experienced | workday
 Aevius Labs | aevius | ashby
 American Express Global Business Travel | travelhrportal:wd1:jobs | workday
+Angi | angi | ashby
 Applied Intuition | appliedintuition | greenhouse
 AstraZeneca | astrazeneca:wd3:Careers | workday
 Baba | baba | ashby
 Bayesian Health | bayesianhealth | ashby
 BlackLine | blackline:wd108:BlackLineCareers | workday
+Bright Machines | brightmachines | lever
 CHIRP Robotics | chirprobotics | lever
 Cigna Group | cigna:wd5:cignacareers | workday
 Clark Construction | clark:wd503:clarkexternal | workday
+CoW DAO | cow-dao | ashby
 Dexcom | dexcom:wd1:Dexcom | workday
 DHI Group | dhigroupinc | greenhouse
 Diamond Foundry | diamondfoundry | lever
@@ -33,7 +36,9 @@ Kroll Bond Rating Agency | krollbondratingagency | greenhouse
 Liberty University | liberty:wd5:lu_job_board_staff | workday
 Machina Cognita Technologies | machinacognita | ashby
 Maersk | maersk:wd3:Maersk_Manual | workday
+MiniMed | mdtkangaroo:wd108:MiniMedCareers | workday
 Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
+Neptune Medical | neptunemedical | greenhouse
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
 Pathward | pathward | greenhouse
 Podium Automation | podium-automation | ashby
