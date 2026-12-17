@@ -19,6 +19,7 @@ DHI Group | dhigroupinc | greenhouse
 Diamond Foundry | diamondfoundry | lever
 DLH | dlhcorporation | greenhouse
 Draper | draper:wd5:Draper_Careers | workday
+E-Space | espace | lever
 Edwards Lifesciences | edwards:wd5:edwardscareers | workday
 Evio | evio | greenhouse
 FedEx Freight | freight:wd108:FXF_External_Career_Site | workday
@@ -31,7 +32,9 @@ Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Intel | intel:wd1:en-us | workday
 January | january | ashby
+K2 Space | k2spacecorporation | greenhouse
 Kafene | kafene | ashby
+Keyfactor | keyfactorinccampusrecruiting | greenhouse
 Kroll Bond Rating Agency | krollbondratingagency | greenhouse
 Liberty University | liberty:wd5:lu_job_board_staff | workday
 Machina Cognita Technologies | machinacognita | ashby
@@ -40,12 +43,14 @@ MiniMed | mdtkangaroo:wd108:MiniMedCareers | workday
 Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
 Neptune Medical | neptunemedical | greenhouse
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
+Oddball | oddball | greenhouse
 Pathward | pathward | greenhouse
 Podium Automation | podium-automation | ashby
 Postman | postman | greenhouse
 Quantum Space | quantumspacellc | greenhouse
 Rady Children's Health | rch:wd108:Careers | workday
 Redly Games | redlygames | ashby
+Republic Services | republic:wd5:Republic | workday
 Rescale | rescale | ashby
 Snap | snapchat:wd1:sourced | workday
 Spade | spade | ashby
