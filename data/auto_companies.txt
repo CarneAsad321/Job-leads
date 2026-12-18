@@ -1,4 +1,5 @@
 Abaka AI | abaka.ai | ashby
+ABC Fitness | abcfinancial:wd5:abcfinancialservices | workday
 Absci | absci | ashby
 Adobe | adobe:wd5:external_experienced | workday
 Aevius Labs | aevius | ashby
@@ -39,6 +40,7 @@ Kroll Bond Rating Agency | krollbondratingagency | greenhouse
 Liberty University | liberty:wd5:lu_job_board_staff | workday
 Machina Cognita Technologies | machinacognita | ashby
 Maersk | maersk:wd3:Maersk_Manual | workday
+Mastercard | mastercard:wd1:CorporateCareers | workday
 MiniMed | mdtkangaroo:wd108:MiniMedCareers | workday
 Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
 Neptune Medical | neptunemedical | greenhouse
