@@ -15,6 +15,7 @@ CHIRP Robotics | chirprobotics | lever
 Cigna Group | cigna:wd5:cignacareers | workday
 Clark Construction | clark:wd503:clarkexternal | workday
 CoW DAO | cow-dao | ashby
+DensityAI | densityai | greenhouse
 Dexcom | dexcom:wd1:Dexcom | workday
 DHI Group | dhigroupinc | greenhouse
 Diamond Foundry | diamondfoundry | lever
@@ -27,16 +28,19 @@ FedEx Freight | freight:wd108:FXF_External_Career_Site | workday
 Fireworks AI | fireworksai | greenhouse
 Forward Networks | forwardnetworks | greenhouse
 Gauntlet Networks | gauntlet | lever
+General Dynamics Information Technology | gdit:wd5:external_career_site | workday
 Genius Sports | geniussports | greenhouse
 Hewlett Packard Enterprise | hpe:wd5:WFMathpe | workday
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
+Inferact | inferact | ashby
 Intel | intel:wd1:en-us | workday
 January | january | ashby
 K2 Space | k2spacecorporation | greenhouse
 Kafene | kafene | ashby
 Keyfactor | keyfactorinccampusrecruiting | greenhouse
 Kroll Bond Rating Agency | krollbondratingagency | greenhouse
+Learfield Amplify | learfield:wd5:Learfield | workday
 Liberty University | liberty:wd5:lu_job_board_staff | workday
 Machina Cognita Technologies | machinacognita | ashby
 Maersk | maersk:wd3:Maersk_Manual | workday
@@ -52,9 +56,13 @@ Postman | postman | greenhouse
 Quantum Space | quantumspacellc | greenhouse
 Rady Children's Health | rch:wd108:Careers | workday
 Redly Games | redlygames | ashby
+Redwood Research | redwoodresearch | ashby
 Republic Services | republic:wd5:Republic | workday
 Rescale | rescale | ashby
+Rosendin | rosendin:wd1:Careers | workday
+Santander | santander:wd3:SantanderCareers | workday
 Snap | snapchat:wd1:sourced | workday
+Sompo International Holdings | endurance:wd103:SompoInternational | workday
 Spade | spade | ashby
 Success Academy Charter School | successacademycharterschool | greenhouse
 T-Mobile | tmobile:wd1:External | workday
