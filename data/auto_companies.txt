@@ -50,6 +50,7 @@ Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
 Neptune Medical | neptunemedical | greenhouse
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
 Oddball | oddball | greenhouse
+Parambil | parambil | ashby
 Pathward | pathward | greenhouse
 Podium Automation | podium-automation | ashby
 Postman | postman | greenhouse
