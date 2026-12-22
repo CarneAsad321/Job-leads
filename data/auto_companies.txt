@@ -23,6 +23,8 @@ DLH | dlhcorporation | greenhouse
 Draper | draper:wd5:Draper_Careers | workday
 E-Space | espace | lever
 Edwards Lifesciences | edwards:wd5:edwardscareers | workday
+Element Biosciences | elementbiosciences | greenhouse
+Elliott Davis | elliottdavis:wd5:ED | workday
 Evio | evio | greenhouse
 FedEx Freight | freight:wd108:FXF_External_Career_Site | workday
 Fireworks AI | fireworksai | greenhouse
@@ -30,10 +32,12 @@ Forward Networks | forwardnetworks | greenhouse
 Gauntlet Networks | gauntlet | lever
 General Dynamics Information Technology | gdit:wd5:external_career_site | workday
 Genius Sports | geniussports | greenhouse
+Henry Ford Health | HenryFordHealth1 | smartrecruiters
 Hewlett Packard Enterprise | hpe:wd5:WFMathpe | workday
 Hippocratic AI | Hippocratic%20AI | ashby
 Illumina | illumina:wd1:illumina-careers | workday
 Inferact | inferact | ashby
+Insulet | insulet:wd5:insuletcareers | workday
 Intel | intel:wd1:en-us | workday
 January | january | ashby
 K2 Space | k2spacecorporation | greenhouse
@@ -50,6 +54,7 @@ Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
 Neptune Medical | neptunemedical | greenhouse
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
 Oddball | oddball | greenhouse
+Palisade Research | palisade-research | ashby
 Parambil | parambil | ashby
 Pathward | pathward | greenhouse
 Podium Automation | podium-automation | ashby
@@ -67,6 +72,7 @@ Sompo International Holdings | endurance:wd103:SompoInternational | workday
 Spade | spade | ashby
 Success Academy Charter School | successacademycharterschool | greenhouse
 T-Mobile | tmobile:wd1:External | workday
+Tapestry | tapestryenergy | greenhouse
 The Boeing Company | boeing:wd1:EXTERNAL_CAREERS | workday
 The Clearing House | theclearinghouse:wd108:TheClearingHouse | workday
 TP-ICAP | tp:wd107:TP-ICAP | workday
