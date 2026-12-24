@@ -16,6 +16,7 @@ Cast & Crew | castandcrew:wd503:CastandCrew | workday
 CHIRP Robotics | chirprobotics | lever
 Cigna Group | cigna:wd5:cignacareers | workday
 Clark Construction | clark:wd503:clarkexternal | workday
+Cognitiv | cognitiv | greenhouse
 CoW DAO | cow-dao | ashby
 CYLNDR Studios | cylndrstudios | greenhouse
 DensityAI | densityai | greenhouse
@@ -57,7 +58,9 @@ Mindy Support | mindy | lever
 MiniMed | mdtkangaroo:wd108:MiniMedCareers | workday
 Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
 Neptune Medical | neptunemedical | greenhouse
+Neurocrine Biosciences | neurocrine:wd5:Neurocrinecareers | workday
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
+OceanX | oceanx | greenhouse
 Oddball | oddball | greenhouse
 Palisade Research | palisade-research | ashby
 Parambil | parambil | ashby
