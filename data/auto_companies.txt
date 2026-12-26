@@ -58,6 +58,7 @@ Mastercard | mastercard:wd1:CorporateCareers | workday
 Mindy Support | mindy | lever
 MiniMed | mdtkangaroo:wd108:MiniMedCareers | workday
 Moffitt Cancer Center | moffitt:wd108:Moffitt | workday
+MS Transverse Insurance Group | msigna:wd5:MSTC | workday
 Neptune Medical | neptunemedical | greenhouse
 Neurocrine Biosciences | neurocrine:wd5:Neurocrinecareers | workday
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
@@ -82,6 +83,7 @@ Sompo International Holdings | endurance:wd103:SompoInternational | workday
 Spade | spade | ashby
 Success Academy Charter School | successacademycharterschool | greenhouse
 T-Mobile | tmobile:wd1:External | workday
+Take Two | t2earlycareers | greenhouse
 Tapestry | tapestryenergy | greenhouse
 The Boeing Company | boeing:wd1:EXTERNAL_CAREERS | workday
 The Clearing House | theclearinghouse:wd108:TheClearingHouse | workday
