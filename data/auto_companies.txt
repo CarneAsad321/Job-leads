@@ -17,6 +17,7 @@ CHIRP Robotics | chirprobotics | lever
 Cigna Group | cigna:wd5:cignacareers | workday
 Clark Construction | clark:wd503:clarkexternal | workday
 Cognitiv | cognitiv | greenhouse
+College Board | collegeboard:wd1:CBCareers | workday
 CoW DAO | cow-dao | ashby
 CYLNDR Studios | cylndrstudios | greenhouse
 DensityAI | densityai | greenhouse
@@ -25,10 +26,12 @@ DHI Group | dhigroupinc | greenhouse
 Diamond Foundry | diamondfoundry | lever
 DLH | dlhcorporation | greenhouse
 Draper | draper:wd5:Draper_Careers | workday
+DwyerOmega | dwyeromega:wd503:DwyerOmega | workday
 E-Space | espace | lever
 Edwards Lifesciences | edwards:wd5:edwardscareers | workday
 Element Biosciences | elementbiosciences | greenhouse
 Elliott Davis | elliottdavis:wd5:ED | workday
+Endeavour | summer_intern_program | greenhouse
 Evio | evio | greenhouse
 FedEx Freight | freight:wd108:FXF_External_Career_Site | workday
 Fireworks AI | fireworksai | greenhouse
@@ -50,6 +53,7 @@ K2 Space | k2spacecorporation | greenhouse
 Kafene | kafene | ashby
 Keyfactor | keyfactorinccampusrecruiting | greenhouse
 Kroll Bond Rating Agency | krollbondratingagency | greenhouse
+Lanteris Space Systems | intuitivemachines:wd115:lanterisspace | workday
 Learfield Amplify | learfield:wd5:Learfield | workday
 Liberty University | liberty:wd5:lu_job_board_staff | workday
 Machina Cognita Technologies | machinacognita | ashby
@@ -80,6 +84,7 @@ Rosendin | rosendin:wd1:Careers | workday
 Santander | santander:wd3:SantanderCareers | workday
 Snap | snapchat:wd1:sourced | workday
 Sompo International Holdings | endurance:wd103:SompoInternational | workday
+Sony | sonyglobal:wd1:SonyJapanCareers | workday
 Spade | spade | ashby
 Success Academy Charter School | successacademycharterschool | greenhouse
 T-Mobile | tmobile:wd1:External | workday
