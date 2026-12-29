@@ -3,6 +3,7 @@ ABC Fitness | abcfinancial:wd5:abcfinancialservices | workday
 Absci | absci | ashby
 Adobe | adobe:wd5:external_experienced | workday
 Aevius Labs | aevius | ashby
+All Purpose | allpurpose | ashby
 Alterra Labs | alterra-labs | ashby
 American Express Global Business Travel | travelhrportal:wd1:jobs | workday
 Angi | angi | ashby
@@ -10,6 +11,7 @@ Applied Intuition | appliedintuition | greenhouse
 AstraZeneca | astrazeneca:wd3:Careers | workday
 Baba | baba | ashby
 Bayesian Health | bayesianhealth | ashby
+Beli | beli | ashby
 BlackLine | blackline:wd108:BlackLineCareers | workday
 Bright Machines | brightmachines | lever
 Cast & Crew | castandcrew:wd503:CastandCrew | workday
@@ -20,6 +22,7 @@ Cognitiv | cognitiv | greenhouse
 College Board | collegeboard:wd1:CBCareers | workday
 CoW DAO | cow-dao | ashby
 CYLNDR Studios | cylndrstudios | greenhouse
+Cypherpunk | cypherpunk | ashby
 DensityAI | densityai | greenhouse
 Dexcom | dexcom:wd1:Dexcom | workday
 DHI Group | dhigroupinc | greenhouse
