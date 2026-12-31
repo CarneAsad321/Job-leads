@@ -72,6 +72,7 @@ Neurocrine Biosciences | neurocrine:wd5:Neurocrinecareers | workday
 Northrop Grumman | ngc:wd1:Northrop_Grumman_External_Site | workday
 OceanX | oceanx | greenhouse
 Oddball | oddball | greenhouse
+Onyx Odds | onyxodds | greenhouse
 Palisade Research | palisade-research | ashby
 Parambil | parambil | ashby
 Pathward | pathward | greenhouse
@@ -101,6 +102,7 @@ Twin Labs | twin-so | ashby
 Underwriters Laboratories | ulse:wd5:ulricareers | workday
 University Corporation for Atmospheric Research | ucar:wd5:UCAR_Careers | workday
 USAA | usaa:wd1:USAAJOBSWD | workday
+Visa | visa:wd5:Visa_Talent_Portal | workday
 Warner Bros. | warnerbros:wd5:global | workday
 WhatNot | whatnot | ashby
 Winklevoss Capital | winklevosscapital | ashby
